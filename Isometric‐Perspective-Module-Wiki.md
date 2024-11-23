@@ -1,7 +1,3 @@
-Welcome to the isometric-perspective wiki!
-
-# Isometric-Perspective Module Wiki
-
 ## Overview
 
 Aqui estão as explicações mais detalhadas de como funcionam as funcionalidades do módulo, com vídeos ilustrativos.
