@@ -9,57 +9,24 @@ Here are some videos demonstrating how to use the module's features.
 
 https://github.com/user-attachments/assets/240b9127-9a75-4ba3-af1e-9eaeba4d3379
 
-### **2. Tile Sprite Adjustments**
 
-Fine-tune the appearance of tokens in isometric scenes:
 
-- **Position:** Move the token sprite along the X and Y axes to better align with the isometric grid.
-- **Scale:** Resize the token sprite. Increasing token size automatically increases its sprite size proportionally.
+### 2. Token Sprite Adjustments
+- Horizontal and vertical sprite position
+- Sprite scale
 
-#### How to Use:
-1. Right-click a token to open its HUD.
-2. Adjust **Position** and **Scale** using the sliders in the "Isometric Settings" tab.
-3. Changes are instantly reflected on the canvas.
+https://github.com/user-attachments/assets/4f812017-0602-4fea-bda8-f4bf758dd319
 
-![Token Adjustments Panel](image_placeholder)
 
----
 
-### **3. Tile Sprite Adjustments**
+### 3. Tile Sprite Adjustments
+Similar to tokens, can change tiles position offset, scale, and flip the tile horizontally.
 
-Similar to tokens, tiles can be precisely positioned and resized:
+https://github.com/user-attachments/assets/08379617-b12c-43fd-b5d3-30dd0486be5c
 
-- **Position:** Fine-tune the X and Y offsets to fit the isometric grid.
-- **Scale:** Resize tiles to match the map and scene.
-- **Flip Tile Option:** Quickly flip a tile horizontally for faster placement.
 
-#### How to Use:
-1. Select a tile and open its configuration menu.
-2. Use the **Position** and **Scale** sliders under the "Isometric Settings" tab.
-3. Click the **Flip Tile** button to horizontally flip the tile.
 
-![Tile Adjustments Panel](image_placeholder)
+### 4. Token Height Visual Cues
+When tokens have elevation, their sprite is adjusted to reflect height with a circular shadow and a vertical line sprite connecting the token to its shadow
 
----
-
-### **4. Token Height Visual Cues**
-
-When tokens have elevation, their sprite is adjusted to reflect height. This includes:
-
-- **Dynamic Shadows:** A circular shadow beneath the token adjusts based on its height.
-- **Height Indicator Line:** A vertical line sprite connects the token to its shadow, providing a clear visual cue.
-
-#### How to Use:
-1. Set the token’s elevation value in its configuration menu.
-2. Observe the token’s shadow and height line automatically adjust on the canvas.
-
-![Token Height Indicators](image_placeholder)
-
----
-
-## Additional Notes
-
-- All features are accessible through intuitive menus and settings, ensuring ease of use.
-- For advanced users, settings can be configured programmatically using the module's API.
-
-Feel free to add your own figures and illustrations for each section to make the steps clearer for your players and collaborators!
+https://github.com/user-attachments/assets/7c9a0aa3-c39c-4b6b-82d2-12e1b8201c7f
