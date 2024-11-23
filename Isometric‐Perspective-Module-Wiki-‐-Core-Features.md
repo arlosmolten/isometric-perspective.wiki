@@ -1,21 +1,15 @@
 ## Overview
 
-Aqui estão as explicações mais detalhadas de como funcionam as funcionalidades do módulo, com vídeos ilustrativos.
+Here are some videos demonstrating how to use the module's features.
 
-### **1. Dual Canvas Perspectives**
-#### How to Use:
-1. Activate **Enable Isometric Perspective** from the Scene Configuration menu.
-2. Choose between **Top-Down Isometric** or **Native Isometric** under the perspective settings.
-3. If using Native Isometric, use the scale slider to adjust the map.
+### 1. Scene Options
+- Enable Isometric Perspective for this Scene
+- Transform Background Image for native isometric maps
+- Isometric Scale
 
-![Dual Canvas Perspective Options](image_placeholder)
+https://github.com/user-attachments/assets/240b9127-9a75-4ba3-af1e-9eaeba4d3379
 
-
-https://github.com/user-attachments/assets/9dab96d7-bda8-46af-a063-05d62d0006e9
-
----
-
-### **2. Token Sprite Adjustments**
+### **2. Tile Sprite Adjustments**
 
 Fine-tune the appearance of tokens in isometric scenes:
 
